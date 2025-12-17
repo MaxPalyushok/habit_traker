@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "660553287745",
+    "project_id": "loginsignup-d88be",
+    "storage_bucket": "loginsignup-d88be.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:660553287745:android:1eaab58baa29c435525ec0",
+        "android_client_info": {
+          "package_name": "com.example.habit_traker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "660553287745-a4u320fht9a1cilk2lbm82ao9bu4sim6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.habit_traker",
+            "certificate_hash": "8f84507cb5ec84ca3bfb71d5134b56718688a154"
+          }
+        },
+        {
+          "client_id": "660553287745-8gkcj3h155ej5hejfmisaqlom30tpsdh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwXW3lp7FMHQle_dESSEGjIBAcy0ZiKqA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "660553287745-8gkcj3h155ej5hejfmisaqlom30tpsdh.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
